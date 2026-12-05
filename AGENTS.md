@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the institutional portfolio on the index route with section anchors; these sections share one browsing and quotation flow.
+- Keep category filtering and case-to-quotation mapping in the browser-safe portfolio module so interaction rules can be tested independently.
+- Use semantic monochrome tokens and studio Button variants for the site's visual system; this keeps all sections and controls consistent.
+- Use Radix Dialog primitives for full-screen cases and mobile navigation to preserve keyboard access, focus trapping and Escape dismissal.
+- Do not claim a quotation was sent until a real delivery channel is configured; keep contact destinations unset rather than inventing addresses.
+- Keep quotation URL generation in a browser-safe contact module; the form prepares a WhatsApp message and only the visitor completes its delivery.
+- Keep conceptual case data separate from the route; asset pointers and category types provide one consistent source for the grid and case dialog.
